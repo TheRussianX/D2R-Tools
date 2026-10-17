@@ -7,7 +7,7 @@ modelfiles = glob.glob (workdir+'\\*.fbx')
 for model_f in modelfiles:
     bpy.ops.import_scene.fbx(filepath=model_f)
     modelname = os.path.split(model_f)[1].split(".")[0]
-    fbxpath = workdir+'\\'+modelname+'.fbx'
+    #fbxpath = workdir+'\\'+modelname+'.fbx'
     blendpath = workdir+'\\'+modelname+'.blend'
     texpath = workdir+'\\textures\\'
     texturefiles = glob.glob (texpath+'*.png')
