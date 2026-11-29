@@ -1,7 +1,7 @@
 Check the subfolders for the scripts. Folder names are self-explanatory.   
 All relevant scripts for shaders and import assume that you exported the textures as PNG.  
 
-Sometimes a .model file will include 2 meshes instead of one, so to export the character without missing components I use the following parameters:  
+Sometimes a .model file will include 2 or more meshes instead of one, so to export the character without missing components I use the following parameters:  
 a.Noesis GR2 plugin settings:  
 ANIMATION_MODE = 2 (only the animations from the model file, which are none)  
 SKELETON_LOAD = 1  
