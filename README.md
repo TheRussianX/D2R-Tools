@@ -1,3 +1,5 @@
+Check the subfolders for the scripts. Folder names are self-explanatory.  
+
 Sometimes a .model file will include 2 meshes instead of one, so to export the character without missing components I use the following parameters:  
 a.Noesis GR2 plugin settings:  
 ANIMATION_MODE = 2 (only the animations from the model file, which are none)  
@@ -8,7 +10,7 @@ b.Noesis batch export:
 Input extension: model  
 Output extension: fbx  
 Additional parameters -fbxtexext .png -scale 80 -fbxmultitake  
-Output path $inpath$\$inname$.$outext$  
+Output path $inpath$\\$inname$.$outext$  
 Recursive  
 
 Warning! This method sometimes merge 2 differents LODs (level of detail) of the same mesh, both present in the same LOD0.model file, if the internal name of the LODs are the same (without numbers). If all your mesh names start with a number (example 0001_) you're good. If there are some meshes without the number prefix those might be 2 fused LODs. I noticed this problem with CorruptedRogue outfit, Steleton Outfit, Pantherwoman outfit.  
@@ -16,20 +18,26 @@ Warning! This method sometimes merge 2 differents LODs (level of detail) of the 
 I used scale 80 to have in Blender models between 1.65m-1.9m (humans) and 4m high (monsters). Always keep at least the Normal maps exported along model, because they will also have the blue channel (that is missing if you only convert the textures).  
 
 To batch export the animations:  
-a.Generate for each animation track a Noesis scene file using the Python script, you have to know the total number of tracks  
-b.Put the Noesis scene files in the same folder as the "torso_lod0.model"/"torso_lit_lod0.model"/"torso_stp_lod0.model" is  
-c.Noesis GR2 plugin settings:  
+If possible, use as mesh the [character].skeleton file renamed as skel.model . "anims_copy_skeleton_to_model.py" will do this automatically for all models in its target folder.  
+After that there's "anims_generate_Noesis_scene_D2R_skel_by_numtracksTXT.py" that automatically creates a set of NOESIS scene file for each model, by reading the "n tracks.txt" from each model file folder, after its first load with animations.  
+From this point all you have to do in Noesis is batch export NOESIS (scene) to FBX. Do not scale animations in Noesis! Blender script "Blender_import_anims_rename_save.py" will do it automatically.  
+
+Noesis GR2 plugin settings:  
 ANIMATION_MODE = 1 (paired file)  
-SKELETON_LOAD = 1  
+SKELETON_LOAD = 0  
 MERGE_SCENE = 0  
 
 d.Noesis batch export:  
 input: noesis  
 output: fbx  
 output path: $inpath$\$inname$.$outext$  
-Recursive
+Recursive  
 
-Some models, as regurgitator1, bloodgolem, minionspawner, swarm, etc have too many meshes and Noesis will crash when attempting to load mesh + skeleton + animation for each mesh. The workaround is to copy the skeleton file from its folder to the character's main folder, rename it as skel.model and use generate_Noesis_scene_D2R_skel.py to generate a Noesis scene for each animation. This will include only the skeleton and animation, no mesh and no crash. You have to change fmt_GR2Reader.py options to ANIMATION_MODE = 1 and SKELETON_LOAD = 0  
+Some characters have a scale difference between the rigged model (model+skeleton) and animations, and when you apply animations converted with skel.model method you'll get abnormal deformations, especially at fingers. In that case just export model+skeleton+animation track 0  and then append the animations extracted with skel.model method.
+a.Generate for one animation track a Noesis scene file using the Python script  
+b.Put the Noesis scene file in the same folder as the "torso_lod0.model"/"torso_lit_lod0.model"/"torso_stp_lod0.model" is  
+
+Some models, as regurgitator1, bloodgolem, minionspawner, swarm, etc have too many meshes and Noesis will crash when attempting to load mesh + skeleton + animation for each mesh. The workaround is to copy the skeleton file from its folder to the character's main folder, rename it as skel.model and use generate_Noesis_scene_D2R_skel.py to generate a Noesis scene for each animation. This will include only the skeleton and animation, no mesh and no crash. You have to change fmt_GR2Reader.py options to ANIMATION_MODE = 1 and SKELETON_LOAD = 0 .  
 
 When you import the FBX with animations in Blender always set scale to 80. I always load all the animations in the same Blender scene and rename the actions using the exported animation name list and Blender script.  
 If you only convert texture files to PNG using Noesis it will break the Normal maps (missing blue channel). When exporting model and texture at the same time the Normal maps will be fine, but there will be no ORM and SSS maps.  
