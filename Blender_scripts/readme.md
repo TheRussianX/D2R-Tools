@@ -48,9 +48,7 @@ Blender_make_texture_paths_relative.py
 Blender_remap_duplicate_materials.py  
   
 Blender_rename_actions_from_text_file.py  
-  
-Blender_rename_actions_from_text_file.py.bak  
-  
+This will read the text file containing animations list exported by Noesis "fmt_GR2reader136.py" and will rename the actions inside the scene accordingly. Depending on how you exported the animations, the list may have duplicate entries or even 6x the same entry. See animation export recommendations on using the character's skeleton renamed as skel.model.  
 Blender_rename_actions_from_text_file_experimental_FBX.py  
   
 Blender_rename_busted_materials_before_append.py  
