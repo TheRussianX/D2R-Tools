@@ -33,7 +33,7 @@ output: fbx
 output path: $inpath$\$inname$.$outext$  
 Recursive  
 
-Some characters have a scale difference between the rigged model (model+skeleton) and animations, and when you apply animations converted with skel.model method you'll get abnormal deformations, especially at fingers. In that case just export model+skeleton+animation track 0  and then append the animations extracted with skel.model method.
+Some characters have a scale difference between the rigged model (model+skeleton) and animations, and when you apply animations converted with skel.model method you'll get abnormal deformations, especially at fingers (Natalya and Zombie have wrong rigging, not scaling issue). In that case just export model+skeleton+animation track 0  and then append the animations extracted with skel.model method.
 a.Generate for one animation track a Noesis scene file using the Python script  
 b.Put the Noesis scene file in the same folder as the "torso_lod0.model"/"torso_lit_lod0.model"/"torso_stp_lod0.model" is  
 
