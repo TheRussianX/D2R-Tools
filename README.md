@@ -49,7 +49,7 @@ Now Blender can automatically import all the models, each in its own scene by th
 2.Move the resulting converted texture files inside subfolder '\textures' --> see script 1_move_PNG_from_model_to_textures.py  
 3.Add a blank blender scene near every exported model --> see script 2_copy_Blender_file_to_each_model.py
 4.Run script "create_batch_import_jobs_for Blender_by_model.py" if you still have model files among with fbx; if you cleaned the model files use "create_batch_import_jobs_for Blender_by_fbx.py" . Remember to edit those scripts and put your own paths to Blender, to target folder with the models in it, etc.  
-5.Run the resulting "blender_import_jobs.bat" file and wait for Blender to finish
+5.Run the resulting "blender_import_jobs.bat" file and wait for Blender to finish  
 6.Check the newly made Blender scenes with the imported models
 7.For animations import is also "create_batch_import_anims_for Blender.py"
 
