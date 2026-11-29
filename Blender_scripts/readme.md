@@ -6,7 +6,9 @@ After exporting with Noesis, all exported textures will be in "\[charactername]\
 2_copy_Blender_file_to_each_model.py  
 To make things easier I saved a blank Blender scene to "d:\\Download\\New_testfile.blend' . This script will copy this blank scene near every D2R model file from workfolder. You have to change the workdir path inside the script to correspond to your own D2R workdir. In every model folder is necessary to have a blank Blender scene to later use "create_batch_import_jobs_for_Blender" script  
 
-Blender_batch_convert_FBX.py
+Blender_batch_import_FBX.py  
+Deprecated. Use "create_batch_import_jobs_for_Blender" instead. This script will batch import all the fbx from the current folder and fix the shaders, adding the ORM and SSS maps, if available, to every material.  
+
 Blender_bone_display_Noesis-like.py
 Blender_create_material_from_texture_list.py
 Blender_create_material_from_texture_list_decal.py
