@@ -1,4 +1,5 @@
-Check the subfolders for the scripts. Folder names are self-explanatory.  
+Check the subfolders for the scripts. Folder names are self-explanatory. 
+All relevant scripts for shaders and import assume that you exported the textures as PNG.  
 
 Sometimes a .model file will include 2 meshes instead of one, so to export the character without missing components I use the following parameters:  
 a.Noesis GR2 plugin settings:  
@@ -40,7 +41,7 @@ b.Put the Noesis scene file in the same folder as the "torso_lod0.model"/"torso_
 Some models, as regurgitator1, bloodgolem, minionspawner, swarm, etc have too many meshes and Noesis will crash when attempting to load mesh + skeleton + animation for each mesh. The workaround is to copy the skeleton file from its folder to the character's main folder, rename it as skel.model and use generate_Noesis_scene_D2R_skel.py to generate a Noesis scene for each animation. This will include only the skeleton and animation, no mesh and no crash. You have to change fmt_GR2Reader.py options to ANIMATION_MODE = 1 and SKELETON_LOAD = 0 .  
 
 When you import the FBX with animations in Blender always set scale to 80. I always load all the animations in the same Blender scene and rename the actions using the exported animation name list and Blender script.  
-If you only convert texture files to PNG using Noesis it will break the Normal maps (missing blue channel), except for the updated texture plugin (courtesy of Gemini AI). When exporting model and texture at the same time the Normal maps will be fine, but there will be no ORM and SSS maps.  
+If you only convert texture files to PNG using Noesis it will break the Normal maps (missing blue channel), except for the updated texture plugin (courtesy of Gemini AI). When exporting model and texture at the same time the Normal maps will be fine, but there will be no ORM and SSS maps. Make sure you also have ORM and SSS maps converted inside subfolder "textures".  
 
 Noesis will export FBX with materials containing only diffuse map, alpha map and normal map. To fix the shaders in Blender use "Blender_fix_D2R_Noesis_shaders.py". This Blender script will add SubsurfaceScattering and OcclusionRoughnessMetalness maps to material, but only if the ORM and SSS texture files are present in subfolder "textures" relative to the Blender scene file, and only if they are named like the corresponding albedo texture (example: navi_head_alb.png, navi_head_orm.png, navi_head_sss.png).  
 
