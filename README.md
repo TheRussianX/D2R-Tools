@@ -1,4 +1,4 @@
-Check the subfolders for the scripts. Folder names are self-explanatory. 
+Check the subfolders for the scripts. Folder names are self-explanatory.   
 All relevant scripts for shaders and import assume that you exported the textures as PNG.  
 
 Sometimes a .model file will include 2 meshes instead of one, so to export the character without missing components I use the following parameters:  
