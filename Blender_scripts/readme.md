@@ -41,7 +41,7 @@ Deprecated.  This script will fix the shaders adding the ORM and SSS maps if ava
 
 
 Blender_import_anims_rename_save.py  
- 
+This script will import all fbx files from folder "\[model name]\anims\", rename all contained actions using animations list created by Noesis fmt_GR2reader136.py when animations were exported, and save them as "anims.blend" scene, ready to have its actions appended to main model file.
   
 Blender_import_fbx_fix_shader_rel_path_save_hair_fur.py  
 This script will import all fbx from current folder, fix the shaders adding the ORM and SSS maps if available. Has support also for hair and fur - FLOW and HRT maps. Make texture paths relative and save the scene.  
@@ -55,7 +55,8 @@ Blender_make_texture_paths_relative.py
 This will make all texture paths relative --> "//textures\face_alb.png"
   
 Blender_remap_duplicate_materials.py  
-  
+I don't remeber writing this, I think it will remove duplicate materials  
+
 Blender_rename_actions_from_text_file.py  
 This will read the text file containing animations list exported by Noesis "fmt_GR2reader136.py" and will rename the actions inside the scene accordingly. Depending on how you exported the animations, the list may have duplicate entries or even 6x the same entry. See animation export recommendations on using the character's skeleton renamed as skel.model.  
 Blender_rename_actions_from_text_file_experimental_FBX.py  
