@@ -19,7 +19,7 @@ I used scale 80 to have in Blender models between 1.65m-1.9m (humans) and 4m hig
 
 To batch export the animations:  
 If possible, use as mesh the [character].skeleton file renamed as skel.model . "anims_copy_skeleton_to_model.py" will do this automatically for all models in its target folder.  
-After that there's "anims_generate_Noesis_scene_D2R_skel_by_numtracksTXT.py" that automatically creates a set of NOESIS scene file for each model, by reading the "n tracks.txt" from each model file folder, after its first load with animations.  
+After that there's "anims_generate_Noesis_scene_D2R_skel_by_numtracksTXT.py" that automatically creates a set of NOESIS scene files for each model, by reading the "n tracks.txt" from each model file folder, after its first load with animations.  
 From this point all you have to do in Noesis is batch export NOESIS (scene) to FBX. Do not scale animations in Noesis! Blender script "Blender_import_anims_rename_save.py" will do it automatically.  
 
 Noesis GR2 plugin settings:  
