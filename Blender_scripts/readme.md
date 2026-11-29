@@ -21,9 +21,12 @@ Same as the previuos, used to build a library of Decals
 Blender_create_material_from_texture_list_terrain.py  
 Same as previous, used to build a library of terrain textures  
 
-Blender_create_material_from_texture_list_v3.py
-Blender_current_paths.py
-Blender_fix_barbarian_rig_rotation-translation_in_anims.py
+Blender_create_material_from_texture_list_v3.py  
+Improved version of Blender_create_material_from_texture_list.py, with better path management  
+
+Blender_fix_barbarian_rig_rotation-translation_in_anims.py  
+The Barbarian has all the animations messed up, with the rig rotated and translated. This script used with Animation Auto Offset add-on ("Relative editing" in Dope Sheet) will fix them. See first page readme  
+
 Blender_fix_D2R_Noesis_shaders.py
 Blender_fix_D2R_Noesis_shaders_batch_callable.py
 Blender_fix_rig_translation_in_anims.py
