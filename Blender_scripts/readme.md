@@ -1,1 +1,31 @@
+This folder contains all the scripts I made to automate the import of meshes and animations  
 
+1_move_PNG_from_model_to_textures.py  
+After exporting with Noesis, all exported textures will be in "\[charactername]\" . This script will move the textures, if you exported them as PNG into "\[character name]\textures\" .You have to change the workdir path inside the script to correspond to your own D2R workdir.  
+2_copy_Blender_file_to_each_model.py
+Blender_batch_convert_FBX.py
+Blender_bone_display_Noesis-like.py
+Blender_create_material_from_texture_list.py
+Blender_create_material_from_texture_list_decal.py
+Blender_create_material_from_texture_list_terrain.py
+Blender_create_material_from_texture_list_v3.py
+Blender_current_paths.py
+Blender_fix_barbarian_rig_rotation-translation_in_anims.py
+Blender_fix_D2R_Noesis_shaders.py
+Blender_fix_D2R_Noesis_shaders_batch_callable.py
+Blender_fix_rig_translation_in_anims.py
+Blender_fix_shader_rel_path_v2.py
+Blender_import_anims_rename_save.py
+Blender_import_fbx_fix_shader_rel_path_save.bak
+Blender_import_fbx_fix_shader_rel_path_save_hair_fur.py
+Blender_import_fbx_fix_shader_rel_path_save_v3.py
+Blender_make_texture_paths_relative.py
+Blender_remap_duplicate_materials.py
+Blender_rename_actions_from_text_file.py
+Blender_rename_actions_from_text_file.py.bak
+Blender_rename_actions_from_text_file_experimental_FBX.py
+Blender_rename_busted_materials_before_append.py
+blender_unasset.py
+create_batch_import_anims_for Blender.py
+create_batch_import_jobs_for Blender_by_fbx.py
+create_batch_import_jobs_for Blender_by_model.py
