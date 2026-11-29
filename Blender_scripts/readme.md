@@ -63,7 +63,15 @@ Blender_rename_actions_from_text_file_experimental_FBX.py
   
 Blender_rename_busted_materials_before_append.py  
 Sometimes I had to append materials from a good Blender file to one with busted material with the same name. To prevent the good material to receive a .001 suffix this script will rename the materials from current scene with suffix .001
-blender_unasset.py
-create_batch_import_anims_for Blender.py
-create_batch_import_jobs_for Blender_by_fbx.py
-create_batch_import_jobs_for Blender_by_model.py
+
+blender_unasset.py  
+I had to use a Blender plugin (Material Helper) that marked all my materials as assets in some scene. This script will unmark them.
+
+create_batch_import_anims_for Blender.py  
+This script will create a batch file that for every model in your folder tree will call Blender to load the blank scene planted with "2_copy_Blender_file_to_each_model.py" and to run the script "Blender_import_anims_rename_save.py" . By running the resulting batch file you'll get all animation fbx imported in one anims.blend scene, one for each model in your folder tree.
+
+create_batch_import_jobs_for Blender_by_fbx.py  
+This script will create a batch file that for every fbx in your folder tree will call Blender to load the blank scene planted with "2_copy_Blender_file_to_each_model.py" and to run the script "Blender_import_fbx_fix_shader_rel_path_save_v3.py" . By running the resulting batch file you'll get all fbx imported in one [model name].blend scene, one for each fbx in your folder tree.  
+
+create_batch_import_jobs_for Blender_by_model.py  
+This script will create a batch file that for every model in your folder tree will call Blender to load the blank scene planted with "2_copy_Blender_file_to_each_model.py" and to run the script "Blender_import_fbx_fix_shader_rel_path_save_v3.py" . By running the resulting batch file you'll get all fbx imported in one [model name].blend scene, one for each model in your folder tree.  
