@@ -1,1 +1,9 @@
-
+If you want to export items or environment you'll have a surprise: the models, textures, skeletons and animations won't be neatly arranged in the same folder structure as characters, the same structure I made the Noesis plugin to expect. And there are a lot of meshes to arrange. And for the environment models the textures are all dumped together.
+To rebuild automatically the folder structure for each model file, with no missing textures, you either read its json manifest - exmaple claymore.json - with "read_json.py" script or first load every model in Noesis (by a batch convert to something like obj that can be cleaned afterwards with one of the cleanup scripts) that will generate for each model a tex_list with all the textures that model use.  
+If you have already the tex_list for every model, just run "add_all_model_resources.py"  
+Remember that for either "read_json.py"/"read_json_rename_model_same_path.py"/"add_all_model_resources.py" you have to edit the scripts and change inside the path to your D2R extracted resources, to your works folder, etc.  
+Remember that for those scripts to work you have to extract all the required D2R model, texture, skeleton, animations files in their default folder structure.  
+Note that with Linux or MacOS the script might not work because in those OS-es the paths are case sensitive.
+If you figured out how to use "add_all_model_resources.py" or "read_json.py" you'll get each model in its own folder, keeping the original game folder structure, with its textures in "\textures" subfolder, skeleton in "\skeleton" subfolder and combined.animations in "\animation" subfolder.  
+Note that some models do not have materials assigned and there will be no tex_list for them  
+Note that for Expansion\Town structures there are some empty (black and blue) textures, but with good replacements in another structure folder. Just check all normal maps comparing them with the UV's of the mesh you've imported.
