@@ -13,7 +13,7 @@ Additional parameters -fbxtexext .png -scale 80 -fbxmultitake
 Output path $inpath$\\$inname$.$outext$  
 Recursive  
 
-Warning! This method sometimes merge 2 differents LODs (level of detail) of the same mesh, both present in the same LOD0.model file, if the internal name of the LODs are the same (without numbers). If all your mesh names start with a number (example 0001_) you're good. If there are some meshes without the number prefix those might be 2 fused LODs. I noticed this problem with CorruptedRogue outfit, Steleton Outfit, Pantherwoman outfit.  
+Warning! This method sometimes merge 2 differents LODs (level of detail) of the same mesh, both present in the same LOD0.model file, if the internal name of the LODs are the same (without numbers). If all your mesh names start with a number (example 0001_) you're good. If there are some meshes without the number prefix those might be 2 fused LODs. I noticed this problem with CorruptedRogue outfit, Skeleton Outfit, Pantherwoman outfit.  
 
 I used scale 80 to have in Blender models between 1.65m-1.9m (humans) and 4m high (monsters). Always keep at least the Normal maps exported along model, because they will also have the blue channel (that is missing if you only convert the textures).  
 
@@ -33,7 +33,7 @@ output: fbx
 output path: $inpath$\$inname$.$outext$  
 Recursive  
 
-Some characters have a scale difference between the rigged model (model+skeleton) and animations, and when you apply animations converted with skel.model method you'll get abnormal deformations, especially at fingers (Natalya and Zombie have wrong rigging, not scaling issue). In that case just export model+skeleton+animation track 0  and then append the animations extracted with skel.model method.
+Some characters have a scale difference between the rigged model (model+skeleton) and animations, and when you apply animations converted with skel.model method you'll get abnormal deformations, especially at fingers (Natalya and Zombie have wrong rigging, not scaling issue). In that case just export model+skeleton+animation track 0  and then append the animations extracted with skel.model method.  
 a.Generate for one animation track a Noesis scene file using the Python script  
 b.Put the Noesis scene file in the same folder as the "torso_lod0.model"/"torso_lit_lod0.model"/"torso_stp_lod0.model" is  
 
