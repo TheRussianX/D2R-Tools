@@ -15,8 +15,12 @@ I don't like the way Blender displays the imported bones, with long axis oriente
 Blender_create_material_from_texture_list.py  
 Some models will export without materials. You can still retrieve the textures that model use by "add_all_model_resources" or "read_json" from "Prepare models for export" folder. Once you have all the textures inside "\[model name]\textures\" this script will read all the textures and build the materials with alb, orm, nrm and sss maps. The filenames MUST match : face_alb.png, face_orm.png, face_nrm.png, face_sss.png . All you'll have to do is assign the materials to meshes. To avoid a lot of trial and error check the mesh's UVs and compare to normal textures.  
 
-Blender_create_material_from_texture_list_decal.py
-Blender_create_material_from_texture_list_terrain.py
+Blender_create_material_from_texture_list_decal.py  
+Same as the previuos, used to build a library of Decals  
+
+Blender_create_material_from_texture_list_terrain.py  
+Same as previous, used to build a library of terrain textures  
+
 Blender_create_material_from_texture_list_v3.py
 Blender_current_paths.py
 Blender_fix_barbarian_rig_rotation-translation_in_anims.py
