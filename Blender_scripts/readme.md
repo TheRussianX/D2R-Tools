@@ -9,8 +9,12 @@ To make things easier I saved a blank Blender scene to "d:\\Download\\New_testfi
 Blender_batch_import_FBX.py  
 Deprecated. Use "create_batch_import_jobs_for_Blender" instead. This script will batch import all the fbx from the current folder and fix the shaders, adding the ORM and SSS maps, if available, to every material.  
 
-Blender_bone_display_Noesis-like.py
-Blender_create_material_from_texture_list.py
+Blender_bone_display_Noesis-like.py  
+I don't like the way Blender displays the imported bones, with long axis oriented wrong. This script changes the way the bones are displayed. No scene structure is modified.  
+
+Blender_create_material_from_texture_list.py  
+Some models will export without materials. You can still retrieve the textures that model use by "add_all_model_resources" or "read_json" from "Prepare models for export" folder. Once you have all the textures inside "\[model name]\textures\" this script will read all the textures and build the materials with alb, orm, nrm and sss maps. The filenames MUST match : face_alb.png, face_orm.png, face_nrm.png, face_sss.png . All you'll have to do is assign the materials to meshes. To avoid a lot of trial and error check the mesh's UVs and compare to normal textures.  
+
 Blender_create_material_from_texture_list_decal.py
 Blender_create_material_from_texture_list_terrain.py
 Blender_create_material_from_texture_list_v3.py
