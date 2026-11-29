@@ -2,6 +2,7 @@ If you want to export items or environment you'll have a surprise: the models, t
 To rebuild automatically the folder structure for each model file, with no missing textures, you either read its json manifest - exmaple claymore.json - with "read_json.py" script or first load every model in Noesis (by a batch convert to something like obj that can be cleaned afterwards with one of the cleanup scripts) that will generate for each model a tex_list with all the textures that model use.  
 If you have already the tex_list for every model, just run "add_all_model_resources.py"  
 Remember that for either "read_json.py"/"read_json_rename_model_same_path.py"/"add_all_model_resources.py" you have to edit the scripts and change inside the path to your D2R extracted resources, to your work folder, etc.  
+"add_all_model_resources.py" and "read_json.py" will separate the models into "rigged" folder and "static" folder to make easier the batch export  
 Remember that for those scripts to work you have to extract all the required D2R model, texture, skeleton, animations files in their default folder structure.  
 Note that with Linux or MacOS the script might not work because in those OS-es the paths are case sensitive.
 If you figured out how to use "add_all_model_resources.py" or "read_json.py" you'll get each model in its own folder, keeping the original game folder structure, with its textures in "\textures" subfolder, skeleton in "\skeleton" subfolder and combined.animations in "\animation" subfolder.  
