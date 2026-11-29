@@ -37,16 +37,22 @@ Blender_fix_rig_translation_in_anims.py
 Some animations may have the rig translated (example Skeleton on Z axis). This script used with Animation Auto Offset add-on ("Relative editing" in Dope Sheet) will fix this. See first page readme  
   
 Blender_fix_shader_rel_path_v2.py  
-Deprecated.  This script will fix the shaders adding the ORM and SSS maps if available and make texture paths relative. NO support for hair and furs.
+Deprecated.  This script will fix the shaders adding the ORM and SSS maps if available and make texture paths relative. NO support for hair and fur.  
+
+
 Blender_import_anims_rename_save.py  
-  
-Blender_import_fbx_fix_shader_rel_path_save.bak  
+ 
   
 Blender_import_fbx_fix_shader_rel_path_save_hair_fur.py  
+This script will import all fbx from current folder, fix the shaders adding the ORM and SSS maps if available. Has support also for hair and fur - FLOW and HRT maps. Make texture paths relative and save the scene.  
+Use it with "create_batch_import_jobs_for_Blender" script  
   
 Blender_import_fbx_fix_shader_rel_path_save_v3.py  
+This script will import all fbx from current folder, fix the shaders adding the ORM and SSS maps if available. NO support for hair and fur, but better path management. Make texture paths relative and save the scene.  
+Use it with "create_batch_import_jobs_for_Blender" script  
   
 Blender_make_texture_paths_relative.py  
+This will make all texture paths relative --> "//textures\face_alb.png"
   
 Blender_remap_duplicate_materials.py  
   
