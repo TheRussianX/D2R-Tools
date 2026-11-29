@@ -1,1 +1,1 @@
-
+This folder includes a variety of scripts that will delete temporary unneeded files after Blender import is done, line "New_testfile.blend", *.model, *.texture, etc. Just read the code inside and set the path to your desired cleaning folder. Just set your cleaning folder path inside the scrip, move your folders that need cleaning inside your cleaning folder and run the script.
