@@ -54,7 +54,7 @@ Blender_rename_actions_from_text_file.py.bak
 Blender_rename_actions_from_text_file_experimental_FBX.py  
   
 Blender_rename_busted_materials_before_append.py  
-  
+Sometimes I had to append materials from a good Blender file to one with busted material with the same name. To prevent the good material to receive a .001 suffix this script will rename the materials from current scene with suffix .001
 blender_unasset.py
 create_batch_import_anims_for Blender.py
 create_batch_import_jobs_for Blender_by_fbx.py
