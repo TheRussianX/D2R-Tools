@@ -28,6 +28,7 @@ Blender_fix_barbarian_rig_rotation-translation_in_anims.py
 The Barbarian has all the animations messed up, with the rig rotated and translated. This script used with Animation Auto Offset add-on ("Relative editing" in Dope Sheet) will fix them. See first page readme  
 
 Blender_fix_D2R_Noesis_shaders.py  
+Deprecated. Using now Blender_import_fbx_fix_shader_rel_path_save_hair_fur.py or Blender_import_fbx_fix_shader_rel_path_save_v3.py with create_batch_import_jobs_for_Blender. This script will fix the shaders adding the ORM and SSS maps if available. Has support also for hair and fur - FLOW and HRT maps.
   
 Blender_fix_D2R_Noesis_shaders_batch_callable.py  
   
