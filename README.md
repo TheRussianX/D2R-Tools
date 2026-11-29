@@ -44,6 +44,15 @@ If you only convert texture files to PNG using Noesis it will break the Normal m
 
 Noesis will export FBX with materials containing only diffuse map, alpha map and normal map. To fix the shaders in Blender use "Blender_fix_D2R_Noesis_shaders.py". This Blender script will add SubsurfaceScattering and OcclusionRoughnessMetalness maps to material, but only if the ORM and SSS texture files are present in subfolder "textures" relative to the Blender scene file, and only if they are named like the corresponding albedo texture (example: navi_head_alb.png, navi_head_orm.png, navi_head_sss.png).  
 
+Now Blender can automatically import all the models, each in its own scene by the following pipeline:  
+1.Batch export your models to fbx in the target folder (Noesis), using the above mentioned parameters  
+2.Move the resulting converted texture files inside subfolder '\textures' --> see script 1_move_PNG_from_model_to_textures.py  
+3.Add a blank blender scene near every exported model --> see script 2_copy_Blender_file_to_each_model.py
+4.Run script "create_batch_import_jobs_for Blender_by_model.py" if you still have model files among with fbx; if you cleaned the model files use "create_batch_import_jobs_for Blender_by_fbx.py" . Remember to edit those scripts and put your own paths to Blender, to target folder with the models in it, etc.  
+5.Run the resulting "blender_import_jobs.bat" file and wait for Blender to finish
+6.Check the newly made Blender scenes with the imported models
+7.For animations import is also "create_batch_import_anims_for Blender.py"
+
 Change log for Noesis GR2 plugin for version 136:  
 a) Automatically loads the skeleton and animation file if the folder structure and naming is respected :  
 \[characterName]\torso_lod0.model  
