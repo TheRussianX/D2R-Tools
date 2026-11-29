@@ -51,7 +51,7 @@ Now Blender can automatically import all the models, each in its own scene by th
 3.Add a blank blender scene near every exported model --> see script 2_copy_Blender_file_to_each_model.py
 4.Run script "create_batch_import_jobs_for Blender_by_model.py" if you still have model files among with fbx; if you cleaned the model files use "create_batch_import_jobs_for Blender_by_fbx.py" . Remember to edit those scripts and put your own paths to Blender, to target folder with the models in it, etc.  
 5.Run the resulting "blender_import_jobs.bat" file and wait for Blender to finish  
-6.Check the newly made Blender scenes with the imported models
+6.Check the newly made Blender scenes with the imported models  
 7.For animations import is also "create_batch_import_anims_for Blender.py"
 
 Change log for Noesis GR2 plugin for version 136:  
@@ -63,7 +63,7 @@ b) Prompt to ask user the track number for the animations - inform user what is 
 c) Option to specifiy argument "-animtrack x" where x is integer smaller than total number of tracks, useful for Noesis batch processing.  
 d) Automatically creates a text file with the total number of animation tracks - after the user specify a track number (the prompt will tell you the max number of tracks).  
 e) Automatically creates a list of loaded animations names the way they were stored in combined.animations ; the list will continuously append new loaded animations until you delete the file.  
-f) Automatically creates a list of textures for the loaded model. Can be used with "read_tex_list.py" to isolate a model with all its textures, even if they come from different folders. No more missing textures on export.
+f) Automatically creates a list of textures for the loaded model. Can be used with "read_tex_list.py" or "add_all_model_resources.py" to isolate a model with all its textures, even if they come from different folders. No more missing textures on export.
 
 Added a new version of D2R texture plugin. Now the plugin reconstruct the Blue channel for Normal Maps. Credits go to Google AI.    
 
