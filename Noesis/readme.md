@@ -17,7 +17,10 @@ e) Automatically creates a list of loaded animations names the way they were sto
 f) Automatically creates a list of textures for the loaded model. Can be used with "read_tex_list.py" to isolate a model with all its textures, even if they come from different folders. No more missing textures on export.
 
 generate_Noesis_scene_D2R_skel.py  
+To export let's say 180 animation, you won't want to load and export each manually. This script will ask you how many animation tracks you want to export and it will generate a Noesis scene file for each animation (the scene will pass the parameter -animtrack to Noesis), using as mesh the character's skeleton file renamed as skel.model. After that just batch export NOESIS files to fbx. This will prevent the duplicate or multiplicate entries for a single animation inside animations list txt.
 
 generate_Noesis_scene_D2R_torso_lod0.py  
+Reserved method for cases where between the rigged model and animation there's some scaling that produces wrong deformations. In this case it's safer to export the whole model+skeleton+animtrack 0 first, and over this rig to append the rest of actions / animations exported using skel.model method.
 
 tool_custom_batch_process.py
+It was annoying that Noesis didn't allow to change default batch export path so I tried a custom approach guided by Gemini AI.
