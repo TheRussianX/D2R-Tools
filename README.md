@@ -16,7 +16,7 @@ Recursive
 
 Warning! This method sometimes merge 2 different LODs (level of detail) of the same mesh, both present in the same LOD0.model file, if the internal name of the LODs is the same (without numbers). If all your mesh names start with a number (example 0001_) you're good. If there are some meshes without the number prefix those might be 2 fused LODs. I noticed this problem with CorruptedRogue outfit, Skeleton Outfit, Pantherwoman outfit.  
 
-I used scale 80 to have in Blender models between 1.65m-1.9m (humans) and 4m high (monsters). Always keep at least the Normal maps exported along model, because they will also have the blue channel (that is missing if you only convert the textures).  
+I used scale 80 to have in Blender models between 1.65m-1.9m (humans) and 4m high (monsters). Always keep at least the Normal maps exported along model, because they will also have the blue channel (that is missing if you only convert the textures with the old D2R_texture plugin).  
 
 To batch export the animations:  
 If possible, use as mesh the [character].skeleton file renamed as skel.model . "anims_copy_skeleton_to_model.py" will do this automatically for all models in its target folder.  
